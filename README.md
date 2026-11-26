@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NeuroOdyssey — Life Beyond Limits
 
 **Four Worlds. One Journey. Limitless Possibilities.**
@@ -97,3 +98,6 @@ The GIFs in [docs/gameplay](docs/gameplay) depict the earlier top-down build.
 - The built-in image generation tool made the [voxel landing art](public/assets/voxel-hero.webp) and portraits for [Student](public/assets/voxel-student.webp), [Gamer](public/assets/voxel-gamer.webp), [Creator](public/assets/voxel-creator.webp) and [Professional](public/assets/voxel-professional.webp). See the [generation prompts](docs/voxel/ART_DIRECTION.md).
 - Phaser graphics, the favicon, the robot fixture and the fallback cutout are original application assets. The speech sample was synthesised from fictional dialogue using the local Microsoft Zira voice. Game effects are procedural. Interface icons are from [Lucide](https://lucide.dev/).
 - Team contribution names were not supplied.
+=======
+# NeuroOdyssey
+>>>>>>> efdabd872959f7b34bf125fdac3060144d11c41b
