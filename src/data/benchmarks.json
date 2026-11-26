@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "methodology": "Use the same build, input and execution-provider settings on both laptops. Record cold and warm runs separately.",
+  "results": []
+}

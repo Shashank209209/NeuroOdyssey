@@ -1,0 +1,15 @@
+# NeuroOdyssey voxel art direction
+
+The written brief described a sunlit, block-built library. The supplied attachment contained that description, and there was no separate reference image in it. The original world art was generated with the built-in image generation tool. All collision geometry, game furniture, lighting tints, projections, textures and character motion are drawn procedurally in the playable isometric arena.
+
+## Landing art
+
+Saved as `public/assets/voxel-hero.webp`.
+
+> Wide landscape original indie adventure game key art for a website hero. Cinematic handcrafted voxel diorama of four connected districts at golden hour, rendered with exquisitely detailed small cubes, original textured terracotta, oak, slate and moss, crepuscular light, soft shadows and warm sunlight. At right centre a tall cutaway university library with shelves of individual colourful wooden block books and a small casually dressed cubic adventurer at a laptop; on the right across a canal or stepped stone paths, compact connected arcade, creative photo studio and railway office buildings. Lush little cubic trees, a few amber windows. Composition shows blocks in beautiful oblique elevated perspective, richly detailed but calm. Reserve the leftmost quarter as deep dark forest green tree shadows and moody architecture for HTML text; key subject sits between x=52% and x=88%. No words, no signage letters, no text, no logos, no trademarks, no characters or textures from existing games. Warm honey gold against deep spruce green, indie game editorial key art, tactility of hand-built miniatures.
+
+## Character selection art
+
+The four quadrants were saved as `public/assets/voxel-student.webp`, `public/assets/voxel-gamer.webp`, `public/assets/voxel-creator.webp` and `public/assets/voxel-professional.webp`.
+
+> An original handcrafted voxel indie adventure video game character selection art atlas, landscape 3:2 four equal edge-to-edge quadrants in a strict 2 by 2 grid cut at the exact centre with no borders, no gutters, no letters and no text. In each quadrant show ONE charming original small full-body cubic person with articulated limbs, appealing proportions, distinctive outfit, facing camera in an elevated three-quarter view in their detailed block-built environment. Upper left: olive-cardigan student with a russet backpack, standing next to richly textured golden wooden desks and tall book stacks in a warm sunlit university library. Upper right: blue hoodie gamer with rust-red headphones standing in a muted teal and slate neighborhood gaming room with desktop PC and warm task lights, subtle neon only. Lower left: auburn-haired copper-jacket content creator with a camera in a coral-clay and sage studio with cube softboxes and colourful poster artwork. Lower right: dark-haired professional in a spruce blazer with a tan satchel in a glass and stone rail office with a plant, desk and terminal departures board with no writing. Every quadrant must have clear silhouettes, contact shadows, original texture details, visual warmth and comfortable composition. No proprietary characters, logos, letters or source-game textures.

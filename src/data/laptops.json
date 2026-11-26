@@ -1,0 +1,33 @@
+{
+  "products": [],
+  "profiles": {
+    "student": {
+      "title": "Portable study laptop",
+      "processor": "Recent mobile processor with support for your coursework apps",
+      "graphics": "Integrated graphics for coursework and slides",
+      "display": "13–14 inch display and a comfortable keyboard",
+      "focus": ["Portability", "Battery evidence", "Offline coursework"]
+    },
+    "gamer": {
+      "title": "Gaming and streaming laptop",
+      "processor": "CPU that meets your games’ and encoder’s recommended requirements",
+      "graphics": "Dedicated GPU sized for your games, with hardware encoding for streaming",
+      "display": "High-refresh screen with cooling tested under sustained load",
+      "focus": ["GPU and cooling", "Hardware encoding", "Streaming effects"]
+    },
+    "creator": {
+      "title": "Creative editing laptop",
+      "processor": "Recent mobile processor compatible with your editing tools",
+      "graphics": "Check your editor’s GPU and video-memory requirements",
+      "display": "Colour-accurate display with a verified gamut",
+      "focus": ["Display quality", "Memory and storage", "Image editing"]
+    },
+    "professional": {
+      "title": "Mobile work laptop",
+      "processor": "Recent mobile processor supported by your meeting and office apps",
+      "graphics": "Integrated graphics for office and meeting workloads",
+      "display": "Matte 13–14 inch display, clear webcam and usable microphone",
+      "focus": ["Portability", "Secure local processing", "Meeting audio"]
+    }
+  }
+}
