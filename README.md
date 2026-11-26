@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # NeuroOdyssey — Life Beyond Limits
 
 **Four Worlds. One Journey. Limitless Possibilities.**
